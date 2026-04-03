@@ -1,0 +1,31 @@
+{
+  "generated_at_utc": "2026-04-02T17:23:16.771112Z",
+  "base_business_time_utc": "2026-03-30T12:00:00Z",
+  "accounts": {
+    "unique_accounts": 2000,
+    "unique_customers": 1300,
+    "cdc_files": 26,
+    "cdc_events": 2445,
+    "delete_events": 25,
+    "late_arriving_updates": 40
+  },
+  "transactions": {
+    "unique_txn_ids": 32374,
+    "cdc_files": 204,
+    "cdc_events": 35154,
+    "update_events": 2600,
+    "delete_events": 180,
+    "burst_events": 339,
+    "test_records": 35
+  },
+  "folders": {
+    "transactions_source_path": "./sample_data/transactions_cdc",
+    "accounts_source_path": "./sample_data/accounts_cdc",
+    "quarantine_examples": "./sample_data/quarantine_examples"
+  },
+  "notes": [
+    "Transactions and accounts follow the repo's JSON CDC schemas.",
+    "Data includes inserts, updates, deletes, late-arriving events, high-value transactions, and cross-border patterns.",
+    "Quarantine examples are intentionally malformed and should not be used in the normal source path."
+  ]
+}

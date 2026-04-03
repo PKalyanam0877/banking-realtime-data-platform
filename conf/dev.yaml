@@ -1,0 +1,32 @@
+app:
+  name: banking-realtime-risk-platform
+  environment: dev
+  timezone: UTC
+
+spark:
+  shuffle_partitions: 16
+  adaptive_enabled: true
+  broadcast_timeout: 600
+
+quality:
+  sample_rows_for_gx: 5000
+  allowed_currencies:
+    - USD
+    - EUR
+    - GBP
+    - CAD
+  allowed_ops:
+    - I
+    - U
+    - D
+  completeness_threshold: 0.99
+
+redshift:
+  host: ${REDSHIFT_HOST}
+  port: 5439
+  database: ${REDSHIFT_DATABASE}
+  user: ${REDSHIFT_USER}
+  password: ${REDSHIFT_PASSWORD}
+  iam_role: ${REDSHIFT_COPY_ROLE_ARN}
+  schema: risk_reporting
+  staging_s3_path: s3://banking-dev-curated/redshift-stage/risk_features

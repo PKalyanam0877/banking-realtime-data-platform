@@ -1,0 +1,2 @@
+{"txn_id":"TXN-BAD-1","account_id":"ACC-000001","amount":"NaN","currency":"USD","op":"X"}
+{"txn_id":"TXN-BAD-2","account_id":null,"amount":-90.4,"currency":"EUR","op":"I"}
